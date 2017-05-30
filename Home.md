@@ -1,4 +1,4 @@
-Welcome to the anak-palau wiki!
+Welcome to the anak-pulau wiki!
 
 It is a project to create open data islands of Indonesia everywhere (OSM, Wikidata, Wikipedia, Commons, raw geojson files).
 
