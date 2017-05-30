@@ -8,3 +8,5 @@ This project is mostly about the small islands of Indonesia near the main island
 Some reference material:
 
 - https://github.com/BesutKode/uni-task-2/wiki/Relevant-websites
+- Index Peta RBI 250000:1 - http://geospasial.bnpb.go.id/petaindeks/indeks250k/indeks_peta250k_v3.html
+- Peta RBI 25000:1 - http://www.bakosurtanal.go.id/peta-rbi-skala-1-25000
